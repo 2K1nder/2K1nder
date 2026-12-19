@@ -14,6 +14,14 @@ I study **Automation and Control** at Kazakh-British Technical University. I wri
 
 [Structured Text exercises](https://github.com/2K1nder/structured-text-projects) · [Process control reports](https://github.com/2K1nder/process-control-projects)
 
+## Robotics
+
+### [RoArm-M2-S drawing robot](https://github.com/2K1nder/roarm-drawing-robot)
+
+Our KBTU team used Python and OpenCV to turn images into pen strokes. On one test image, tracing the centre of thin lines reduced the planned path from **946 mm to 522 mm**. We then measured how the drawing changed as the arm moved across the paper.
+
+[Watch the arm draw](https://github.com/2K1nder/roarm-drawing-robot#readme) · [Run the offline example](https://github.com/2K1nder/roarm-drawing-robot#reproduce-an-offline-example)
+
 ## Network security and privacy
 
 ### [Flow Watch](https://github.com/2K1nder/ml-ids)
