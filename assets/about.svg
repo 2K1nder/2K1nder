@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="190" viewBox="0 0 960 190" stroke-linejoin="round" stroke-linecap="round"><style>@keyframes draw{0%{stroke-dashoffset:1}30%,100%{stroke-dashoffset:0}}
+@keyframes light{0%,4%{opacity:.1}13%,94%{opacity:1}100%{opacity:.1}}
+@keyframes run{to{stroke-dashoffset:-52}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:no-preference){
+.edge{stroke-dasharray:1;animation:draw 10s ease-in-out infinite}
+.letter{animation:light 10s both infinite}
+.flow{animation:run 1.8s linear infinite}
+.rotor{transform-origin:160px 150px;animation:spin 24s linear infinite}
+}</style>
+<defs><pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r=".9" fill="#153155"/></pattern><radialGradient id="light"><stop stop-color="#093674"/><stop offset="1" stop-color="#050c1c"/></radialGradient></defs>
+<rect width="960" height="190" rx="18" fill="#050c1c"/>
+<rect x="2" y="2" width="956" height="186" rx="16" stroke="#16447e" stroke-width="2" fill="none"/>
+<rect x="2" y="2" width="956" height="186" rx="16" stroke="#288aff" stroke-width="2" fill="none" class="edge" pathLength="1"/>
+<text x="30" y="39" fill="#8ad7ff" font-family="Consolas,monospace" font-size="16" font-weight="600" letter-spacing="1">01</text><text x="78" y="40" fill="#e3f5ff" font-family="Arial,sans-serif" font-size="23" font-weight="700" letter-spacing="0">About me</text><path d="M30 57H929" fill="none" stroke="#184777" stroke-width="1" /><path d="M44 85V156" fill="none" stroke="#318dff" stroke-width="2" /><circle cx="44" cy="85" r="5" fill="#8ad7ff"/><text x="66" y="91" fill="#8ad7ff" font-family="Consolas,monospace" font-size="15" font-weight="600" letter-spacing="1">STUDY</text><text x="226" y="91" fill="#e3f5ff" font-family="Arial,sans-serif" font-size="20" font-weight="500" letter-spacing="0">Automation and Control at Kazakh-British Technical University</text><circle cx="44" cy="121" r="5" fill="#8ad7ff"/><text x="66" y="127" fill="#8ad7ff" font-family="Consolas,monospace" font-size="15" font-weight="600" letter-spacing="1">EXPERIENCE</text><text x="226" y="127" fill="#e3f5ff" font-family="Arial,sans-serif" font-size="20" font-weight="500" letter-spacing="0">Intergas Central Asia  /  PLC diagnostics and compressor testing</text><circle cx="44" cy="157" r="5" fill="#8ad7ff"/><text x="66" y="163" fill="#8ad7ff" font-family="Consolas,monospace" font-size="15" font-weight="600" letter-spacing="1">FOCUS</text><text x="226" y="163" fill="#e3f5ff" font-family="Arial,sans-serif" font-size="20" font-weight="500" letter-spacing="0">PLC programming, operator interfaces and process simulation</text></svg>

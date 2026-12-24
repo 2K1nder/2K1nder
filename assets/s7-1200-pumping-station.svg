@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="115" viewBox="0 0 960 115" stroke-linejoin="round" stroke-linecap="round"><style>@keyframes draw{0%{stroke-dashoffset:1}30%,100%{stroke-dashoffset:0}}
+@keyframes light{0%,4%{opacity:.1}13%,94%{opacity:1}100%{opacity:.1}}
+@keyframes run{to{stroke-dashoffset:-52}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:no-preference){
+.edge{stroke-dasharray:1;animation:draw 10s ease-in-out infinite}
+.letter{animation:light 10s both infinite}
+.flow{animation:run 1.8s linear infinite}
+.rotor{transform-origin:160px 150px;animation:spin 24s linear infinite}
+}</style>
+<defs><pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r=".9" fill="#153155"/></pattern><radialGradient id="light"><stop stop-color="#093674"/><stop offset="1" stop-color="#050c1c"/></radialGradient></defs>
+<rect width="960" height="115" rx="18" fill="#050c1c"/>
+<rect x="2" y="2" width="956" height="111" rx="16" stroke="#16447e" stroke-width="2" fill="none"/>
+<rect x="2" y="2" width="956" height="111" rx="16" stroke="#288aff" stroke-width="2" fill="none" class="edge" pathLength="1"/>
+<g transform="translate(33 30)"><g opacity=".32"><path d="M0 51H13V8H67M0 51H13C20 51 18 8 49 8H67" fill="none" stroke="#006bff" stroke-width="9.6" /></g><g opacity=".48"><path d="M0 51H13V8H67M0 51H13C20 51 18 8 49 8H67" fill="none" stroke="#087cff" stroke-width="4.6" /></g><path d="M0 51H13V8H67M0 51H13C20 51 18 8 49 8H67" fill="none" stroke="#8ad7ff" stroke-width="1.6" /></g><text x="132" y="45" fill="#e3f5ff" font-family="Arial,sans-serif" font-size="24" font-weight="700" letter-spacing="0">Pump station pressure control</text><text x="620" y="43" fill="#8ad7ff" font-family="Consolas,monospace" font-size="16" font-weight="500" letter-spacing="1">S7-1200  /  MATLAB</text><text x="132" y="82" fill="#bddefb" font-family="Arial,sans-serif" font-size="18" font-weight="500" letter-spacing="0">Tested four PID settings. The simulated response settled in 1.28 s with no overshoot.</text><g opacity=".32"><path d="M902 50L923 29M905 29H923V47" fill="none" stroke="#006bff" stroke-width="9.8" /></g><g opacity=".48"><path d="M902 50L923 29M905 29H923V47" fill="none" stroke="#087cff" stroke-width="4.8" /></g><path d="M902 50L923 29M905 29H923V47" fill="none" stroke="#8ad7ff" stroke-width="1.8" /></svg>
